@@ -12,8 +12,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0)
       '@fast-check/vitest':
-        specifier: ^0.6.0
-        version: 0.6.0(vitest@4.1.12)
+        specifier: ^0.6.1
+        version: 0.6.1(vitest@4.1.12)
       '@stryker-mutator/core':
         specifier: ^9.6.1
         version: 9.6.1(@types/node@25.9.12)
@@ -509,8 +509,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fast-check/vitest@0.6.0':
-    resolution: {integrity: sha512-X3A1Ndio77TDU/pktvFFLVVDbrBoRVcgt6bPDsVOOYVqXxBjxvI4VKy8MgSUn4PJzikvRb8LM3IAlbiqpNMfCQ==}
+  '@fast-check/vitest@0.6.1':
+    resolution: {integrity: sha512-lwv+s3tsXbmttfGS3LSEDH4OI2dGugJReJY+8DZyP4sJP+ysZ0UZO3bhWFhEMANqaHB0H5n6hnQBfVf2OjAi7w==}
     peerDependencies:
       vitest: ^4.1.0 || ^5.0.0
 
@@ -4048,7 +4048,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fast-check/vitest@0.6.0(vitest@4.1.12)':
+  '@fast-check/vitest@0.6.1(vitest@4.1.12)':
     dependencies:
       fast-check: 4.11.0
       vitest: 4.1.12(@types/node@25.9.12)(@vitest/coverage-v8@4.1.12)(vite@8.3.8(@types/node@25.9.12)(esbuild@0.28.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.0))
