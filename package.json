@@ -81,13 +81,13 @@
     "eslint-plugin-prettier": "^5.5.7",
     "inop": "^0.9.4",
     "overtake": "2.1.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "recast": "^0.24.3",
     "sass-embedded": "^1.108.2",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^4.1.12",
-    "vue": "^3.5.46",
+    "vue": "^3.5.47",
     "vuepress": "2.0.0-rc.33"
   },
   "packageManager": "pnpm@10.34.9"
