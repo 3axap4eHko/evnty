@@ -82,7 +82,7 @@
     "inop": "^0.9.4",
     "overtake": "2.1.1",
     "prettier": "^3.10.2",
-    "recast": "^0.24.3",
+    "recast": "^0.24.4",
     "sass-embedded": "^1.108.2",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",

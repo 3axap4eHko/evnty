@@ -63,8 +63,8 @@ importers:
         specifier: ^3.10.2
         version: 3.10.2
       recast:
-        specifier: ^0.24.3
-        version: 0.24.3
+        specifier: ^0.24.4
+        version: 0.24.4
       sass-embedded:
         specifier: ^1.108.2
         version: 1.108.2
@@ -2978,8 +2978,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  recast@0.24.3:
-    resolution: {integrity: sha512-2h8jQB0mhpO1LQu/FO9w6QV9+zGi+inBPiTa2yzSr74/yEL1g+vwodmDallpTojoqQhmtveaUONF62vI4OReMg==}
+  recast@0.24.4:
+    resolution: {integrity: sha512-XAl+LjfLcR4wQ9W+YbpaSpLjtJhFfUnWXxirGqEqi53GxGEUTd92HPjsMsHRilv7wsA+gW6HTZeo6sj9HjgjxQ==}
     engines: {node: '>= 22'}
 
   regex-recursion@6.0.2:
@@ -6741,7 +6741,7 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  recast@0.24.3:
+  recast@0.24.4:
     dependencies:
       ast-types: 0.16.1
       esprima: 4.0.1
