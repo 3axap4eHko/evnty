@@ -63,8 +63,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       recast:
-        specifier: ^0.24.5
-        version: 0.24.5(acorn@8.16.0)
+        specifier: ^0.24.7
+        version: 0.24.7(acorn@8.16.0)
       sass-embedded:
         specifier: ^1.109.0
         version: 1.109.0
@@ -2985,8 +2985,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  recast@0.24.5:
-    resolution: {integrity: sha512-ICWG8xdeuJl3RXeSWnT+GrSH91u/PUzdFYx9+UAaLEcfNp0quhoo5+dL2TOOgbZI8dGz/hzT9k+/vAZkg9w80Q==}
+  recast@0.24.7:
+    resolution: {integrity: sha512-YFTbgYtilnkCotv3OfsMGJAGRs323G5JQvObfgWiRpU/Syhk+ILCELDWJAl4aLBkqeWDv8L5Sp19qtv3dfoWRg==}
     engines: {node: '>= 22'}
     peerDependencies:
       acorn: '>=6.0.0'
@@ -6808,7 +6808,7 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  recast@0.24.5(acorn@8.16.0):
+  recast@0.24.7(acorn@8.16.0):
     dependencies:
       ast-types: 0.16.1
       esprima: 4.0.1
